@@ -1,6 +1,5 @@
-# intro
-Profile Introduction
-Hello! 👋🏾
+
+👋🏾 Hello!
 
 📊 I work as a statistician, epidemiologist, and equity-minded advocate with experience addressing health and social challenges through applied research, data science and analytics, policy, and community engagement. 
 
